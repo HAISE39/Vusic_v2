@@ -1,0 +1,7 @@
+node_modules/
+bin/
+cookies.txt
+.env
+cookies.json
+xmlrpc-session.json
+*.log
